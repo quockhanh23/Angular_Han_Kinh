@@ -1,6 +1,6 @@
-import { ComponentFixture, TestBed } from '@angular/core/testing';
+import {ComponentFixture, TestBed} from '@angular/core/testing';
 
-import { IntroComponent } from './intro.component';
+import {IntroComponent} from './intro.component';
 
 describe('IntroComponent', () => {
   let component: IntroComponent;

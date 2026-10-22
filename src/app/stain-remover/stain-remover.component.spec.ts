@@ -1,6 +1,6 @@
-import { ComponentFixture, TestBed } from '@angular/core/testing';
+import {ComponentFixture, TestBed} from '@angular/core/testing';
 
-import { StainRemoverComponent } from './stain-remover.component';
+import {StainRemoverComponent} from './stain-remover.component';
 
 describe('StainRemoverComponent', () => {
   let component: StainRemoverComponent;

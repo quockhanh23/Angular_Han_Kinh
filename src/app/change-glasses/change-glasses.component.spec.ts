@@ -1,6 +1,6 @@
-import { ComponentFixture, TestBed } from '@angular/core/testing';
+import {ComponentFixture, TestBed} from '@angular/core/testing';
 
-import { ChangeGlassesComponent } from './change-glasses.component';
+import {ChangeGlassesComponent} from './change-glasses.component';
 
 describe('ChangeGlassesComponent', () => {
   let component: ChangeGlassesComponent;

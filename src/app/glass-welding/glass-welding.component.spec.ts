@@ -1,6 +1,6 @@
-import { ComponentFixture, TestBed } from '@angular/core/testing';
+import {ComponentFixture, TestBed} from '@angular/core/testing';
 
-import { GlassWeldingComponent } from './glass-welding.component';
+import {GlassWeldingComponent} from './glass-welding.component';
 
 describe('GlassWeldingComponent', () => {
   let component: GlassWeldingComponent;

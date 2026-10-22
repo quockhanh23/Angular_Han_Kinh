@@ -1,6 +1,6 @@
-import { ComponentFixture, TestBed } from '@angular/core/testing';
+import {ComponentFixture, TestBed} from '@angular/core/testing';
 
-import { FlatteryComponent } from './flattery.component';
+import {FlatteryComponent} from './flattery.component';
 
 describe('FlatteryComponent', () => {
   let component: FlatteryComponent;
