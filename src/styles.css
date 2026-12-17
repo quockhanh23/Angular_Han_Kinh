@@ -22,10 +22,6 @@ body {
   font-size: 16px !important;
 }
 
-.shadowText {
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
-}
-
 .imageFix {
   width: 100%;
   height: auto
@@ -47,4 +43,15 @@ body {
 
 .fs16 {
   font-size: 16px
+}
+
+/* Giữ khung carousel cố định 4:3 (đúng tỉ lệ ảnh) để không nhảy chiều cao khi ảnh đang tải */
+.picsum-img-wrapper {
+  aspect-ratio: 4 / 3;
+  background-color: #e0e0e0;
+}
+
+.picsum-img-wrapper img {
+  height: 100%;
+  object-fit: cover;
 }
